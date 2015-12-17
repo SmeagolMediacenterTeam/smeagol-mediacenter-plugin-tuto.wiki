@@ -9,8 +9,8 @@ Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 	"id":"TutoPlugin",
 	"name":"Nom de Tuto",
 	"version": "1.0.0",
-	"authors": [ "Auteur" ],
-	"main":"DemoPlugin"
+	"authors": [ "SmeagolWorms4" ],
+	"main":"TutoPlugin"
 }
 ```
 
