@@ -66,6 +66,6 @@ Fichier contenant liste des fichiers JS à charger avec le plugin. Pour le momen
 
 ```json
 [
-	"TutoPlugin.js",
+	"TutoPlugin.js"
 ]
 ```
