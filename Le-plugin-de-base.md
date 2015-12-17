@@ -23,7 +23,7 @@ Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 
 La classe principale de votre plugin.
 
-```javascrip
+```javascript
 GollumJS.NS(function() {
 
 	this.TutoPlugin = new GollumJS.Class({
