@@ -14,7 +14,7 @@ Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 }
 ```
 
-* **id** : l'identifiant unique du plugin (deux plugin ne doivents aps avoir le même id.
+* **id** : l'identifiant unique du plugin (deux plugin ne doivents pas avoir le même id.
 * **name**: Nom du plugin
 * **version**: Numéro de version du plugin (MAGEUR,MINOR,BUILD)
 * **main**: Class plugin à instancier
