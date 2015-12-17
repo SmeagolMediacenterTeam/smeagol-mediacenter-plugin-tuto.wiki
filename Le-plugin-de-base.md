@@ -31,7 +31,7 @@ GollumJS.NS(function() {
 		Extends: Server.Plugin,
 		
 		enable: function (done) {
-			console.trace("Activation du plugin");
+			console.trace("Enable Tuto plugin"); // Activation du plugin Tuto
 			
 			// Must be call on the end enable process
 			// Doit être appelé à la fin de l'execution de l'activation
@@ -39,7 +39,7 @@ GollumJS.NS(function() {
 		},
 
 		disable: function (done) {
-			console.trace("Désactivation du plugin");
+			console.trace("Disable Tuto plugin"); // Activation du plugin Tuto
 			
 			// Must be call on the end disable process
 			// Doit être appelé à la fin de l'execution de la desactivation
