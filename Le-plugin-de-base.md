@@ -4,8 +4,8 @@
 
 Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 
-<pre>
 ```json
+<pre>
 {
 	"id":"TutoPlugin",
 	"name":"Nom de Tuto",
@@ -13,9 +13,8 @@ Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 	"authors": [ "Auteur" ],
 	"main":"DemoPlugin"
 }
-```
-<pre>
 </pre>
+```
 
 * **id** : l'identifiant unique du plugin (deux plugin ne doivents aps avoir le même id.
 * **name**: Nom du plugin
