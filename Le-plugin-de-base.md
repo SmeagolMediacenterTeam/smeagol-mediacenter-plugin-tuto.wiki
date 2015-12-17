@@ -69,3 +69,7 @@ Fichier contenant liste des fichiers JS à charger avec le plugin. Pour le momen
 	"TutoPlugin.js"
 ]
 ```
+
+## Exemple complet ##
+
+https://github.com/SmeagolMediacenterTeam/smeagol-mediacenter-plugin-tuto/tree/master/MinimalPlugin
