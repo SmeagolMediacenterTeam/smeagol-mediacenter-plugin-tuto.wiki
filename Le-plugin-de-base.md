@@ -1,18 +1,16 @@
-=== Créer un plugin de base === 
+# Créer un plugin de base 
 
-== Fichier plugin.json ==
+## Fichier plugin.json
 
 Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 
-<code>
-{
-	"id":"TutoPlugin",
-	"name":"Nom de Tuto",
-	"version": "1.0.0",
-	"authors": [ "Auteur" ],
-	"main":"DemoPlugin"
-}
-</code>
+`{`
+	`"id":"TutoPlugin",`
+	`"name":"Nom de Tuto",`
+	`"version": "1.0.0",`
+	`"authors": [ "Auteur" ],`
+	`"main":"DemoPlugin"`
+`}`
 
 * id : l'identifiant unique du plugin (deux plugin ne doivents aps avoir le même id.
 * name: Nom du plugin
