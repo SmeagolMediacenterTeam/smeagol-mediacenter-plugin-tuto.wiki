@@ -4,24 +4,24 @@
 
 Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 
-`{
+{
 	"id":"TutoPlugin",
 	"name":"Nom de Tuto",
-	"version": "1.0.0",`
+	"version": "1.0.0",
 	"authors": [ "Auteur" ],
 	"main":"DemoPlugin"
-}`
+}
 
-* id : l'identifiant unique du plugin (deux plugin ne doivents aps avoir le même id.
-* name: Nom du plugin
-* version: Numéro de version du plugin (MAGEUR,MINOR,BUILD)
-* main: Class plugin à instancier
+* **id** : l'identifiant unique du plugin (deux plugin ne doivents aps avoir le même id.
+* **name**: Nom du plugin
+* **version**: Numéro de version du plugin (MAGEUR,MINOR,BUILD)
+* **main**: Class plugin à instancier
 
-== Fichier TutoPlugin.js ==
+## Fichier TutoPlugin.js
 
 La classe principale de votre plugin.
 
-<code>
+<pre>
 GollumJS.NS(function() {
 
 	this.TutoPlugin = new GollumJS.Class({
@@ -47,18 +47,18 @@ GollumJS.NS(function() {
 	});
 
 });
-</code>
+</pre>
 
 Les méthodes à surcharger possibles sont:
- - beforeProcessEnable:  Appelé avant chaque activation de plugin.
- - enable: Appelé à l'activation du plugin.
- - afterProcessEnable:  Appelé après chaque activation de plugin.
- - beforeProcesDisable:  Appelé avant chaque désactivation de plugin.
- - Disable: Appelé à la désactivation du plugin.
- - afterProcessDisable:  Appelé après chaque désactivation de plugin.
+* **beforeProcessEnable**:  Appelé avant chaque activation de plugin.
+* **enable**: Appelé à l'activation du plugin.
+* **afterProcessEnable**:  Appelé après chaque activation de plugin.
+* **beforeProcesDisable**:  Appelé avant chaque désactivation de plugin.
+* **disable**: Appelé à la désactivation du plugin.
+* **afterProcessDisable**:  Appelé après chaque désactivation de plugin.
 
 
-== Fichier include.json ==
+## Fichier include.json
 
 Fichier contenant liste des fichiers JS à charger avec le plugin. Pour le moment juste TutoPlugin.js
 
