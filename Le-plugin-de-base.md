@@ -23,7 +23,7 @@ Le fichier descriptif de votre plugin. On l'appel aussi le fichier metaInfos.
 
 La classe principale de votre plugin.
 
-<pre>
+```javascrip
 GollumJS.NS(function() {
 
 	this.TutoPlugin = new GollumJS.Class({
@@ -49,7 +49,7 @@ GollumJS.NS(function() {
 	});
 
 });
-</pre>
+```
 
 Les méthodes à surcharger possibles sont:
 * **beforeProcessEnable**:  Appelé avant chaque activation de plugin.
@@ -64,6 +64,8 @@ Les méthodes à surcharger possibles sont:
 
 Fichier contenant liste des fichiers JS à charger avec le plugin. Pour le moment juste TutoPlugin.js
 
+```json
 [
 	"TutoPlugin.js",
 ]
+```
